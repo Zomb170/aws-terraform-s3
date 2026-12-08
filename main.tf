@@ -3,7 +3,7 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "my_terraform_bucket" {
-  bucket = "super-mega-krutoi-bucket-terraform" # Имя должно быть уникальным в мире, добавь свои цифры
+  bucket = "super-mega-krutoi-bucket-terraform" 
   tags = {
     Name        = "My Terraform Bucket"
     Environment = "Dev"
